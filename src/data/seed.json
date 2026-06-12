@@ -1,0 +1,4186 @@
+{
+  "genres": [
+    "인디",
+    "힙합",
+    "R&B",
+    "시티팝",
+    "재즈",
+    "록",
+    "일렉트로닉",
+    "발라드",
+    "K-팝",
+    "로파이",
+    "앰비언트",
+    "뉴진스류"
+  ],
+  "songs": [
+    {
+      "id": "s001",
+      "title": "밤편지",
+      "artist": "아이유",
+      "genre": "인디"
+    },
+    {
+      "id": "s002",
+      "title": "언젠가는",
+      "artist": "잔나비",
+      "genre": "인디"
+    },
+    {
+      "id": "s003",
+      "title": "주저하는 연인들을 위해",
+      "artist": "잔나비",
+      "genre": "인디"
+    },
+    {
+      "id": "s004",
+      "title": "뜨거운 여름밤은 가고 남은 건 우리 뿐이야",
+      "artist": "잔나비",
+      "genre": "인디"
+    },
+    {
+      "id": "s005",
+      "title": "그대 고운 내사랑",
+      "artist": "검정치마",
+      "genre": "인디"
+    },
+    {
+      "id": "s006",
+      "title": "Antifreeze",
+      "artist": "검정치마",
+      "genre": "인디"
+    },
+    {
+      "id": "s007",
+      "title": "everything",
+      "artist": "검정치마",
+      "genre": "인디"
+    },
+    {
+      "id": "s008",
+      "title": "모든 날, 모든 순간",
+      "artist": "폴킴",
+      "genre": "인디"
+    },
+    {
+      "id": "s009",
+      "title": "너의 의미",
+      "artist": "아이유",
+      "genre": "인디"
+    },
+    {
+      "id": "s010",
+      "title": "언제나 봄",
+      "artist": "카더가든",
+      "genre": "인디"
+    },
+    {
+      "id": "s011",
+      "title": "명동콜링",
+      "artist": "장기하와 얼굴들",
+      "genre": "인디"
+    },
+    {
+      "id": "s012",
+      "title": "좋니",
+      "artist": "윤종신",
+      "genre": "인디"
+    },
+    {
+      "id": "s013",
+      "title": "오랜 날 오랜 밤",
+      "artist": "AKMU",
+      "genre": "인디"
+    },
+    {
+      "id": "s014",
+      "title": "시간을 갖자",
+      "artist": "데이브레이크",
+      "genre": "인디"
+    },
+    {
+      "id": "s015",
+      "title": "우리의 밤을 외워요",
+      "artist": "데이브레이크",
+      "genre": "인디"
+    },
+    {
+      "id": "s016",
+      "title": "우주를 줄게",
+      "artist": "볼빨간사춘기",
+      "genre": "인디"
+    },
+    {
+      "id": "s017",
+      "title": "eight",
+      "artist": "아이유",
+      "genre": "힙합"
+    },
+    {
+      "id": "s018",
+      "title": "Officially Missing You",
+      "artist": "Tamia",
+      "genre": "힙합"
+    },
+    {
+      "id": "s019",
+      "title": "flex",
+      "artist": "리듬파워",
+      "genre": "힙합"
+    },
+    {
+      "id": "s020",
+      "title": "시차",
+      "artist": "pH-1",
+      "genre": "힙합"
+    },
+    {
+      "id": "s021",
+      "title": "붙어!Buッタ!",
+      "artist": "pH-1",
+      "genre": "힙합"
+    },
+    {
+      "id": "s022",
+      "title": "Bad Habits",
+      "artist": "pH-1",
+      "genre": "힙합"
+    },
+    {
+      "id": "s023",
+      "title": "Ach오",
+      "artist": "Loco",
+      "genre": "힙합"
+    },
+    {
+      "id": "s024",
+      "title": "우산",
+      "artist": "에픽하이",
+      "genre": "힙합"
+    },
+    {
+      "id": "s025",
+      "title": "Born Hater",
+      "artist": "에픽하이",
+      "genre": "힙합"
+    },
+    {
+      "id": "s026",
+      "title": "fly",
+      "artist": "에픽하이",
+      "genre": "힙합"
+    },
+    {
+      "id": "s027",
+      "title": "hood",
+      "artist": "Beenzino",
+      "genre": "힙합"
+    },
+    {
+      "id": "s028",
+      "title": "Aqua Man",
+      "artist": "Beenzino",
+      "genre": "힙합"
+    },
+    {
+      "id": "s029",
+      "title": "Dali, Van, Picasso",
+      "artist": "빈지노",
+      "genre": "힙합"
+    },
+    {
+      "id": "s030",
+      "title": "rrr",
+      "artist": "저스디스",
+      "genre": "힙합"
+    },
+    {
+      "id": "s031",
+      "title": "VVS",
+      "artist": "미란이",
+      "genre": "힙합"
+    },
+    {
+      "id": "s032",
+      "title": "시발점",
+      "artist": "BIG Naughty",
+      "genre": "힙합"
+    },
+    {
+      "id": "s033",
+      "title": "정이라고 하자",
+      "artist": "BIG Naughty",
+      "genre": "힙합"
+    },
+    {
+      "id": "s034",
+      "title": "해변",
+      "artist": "pH-1",
+      "genre": "힙합"
+    },
+    {
+      "id": "s035",
+      "title": "Stay With Me",
+      "artist": "찬열",
+      "genre": "R&B"
+    },
+    {
+      "id": "s036",
+      "title": "선물",
+      "artist": "멜로망스",
+      "genre": "R&B"
+    },
+    {
+      "id": "s037",
+      "title": "전화번호",
+      "artist": "자이언티",
+      "genre": "R&B"
+    },
+    {
+      "id": "s038",
+      "title": "양화대교",
+      "artist": "자이언티",
+      "genre": "R&B"
+    },
+    {
+      "id": "s039",
+      "title": "꺼내 먹어요",
+      "artist": "자이언티",
+      "genre": "R&B"
+    },
+    {
+      "id": "s040",
+      "title": "No make up",
+      "artist": "자이언티",
+      "genre": "R&B"
+    },
+    {
+      "id": "s041",
+      "title": "blue",
+      "artist": "효린",
+      "genre": "R&B"
+    },
+    {
+      "id": "s042",
+      "title": "답을 찾지 못한 날",
+      "artist": "Crush",
+      "genre": "R&B"
+    },
+    {
+      "id": "s043",
+      "title": "잊어버리지마",
+      "artist": "Crush",
+      "genre": "R&B"
+    },
+    {
+      "id": "s044",
+      "title": "woo ah",
+      "artist": "Crush",
+      "genre": "R&B"
+    },
+    {
+      "id": "s045",
+      "title": "Cereal",
+      "artist": "Crush",
+      "genre": "R&B"
+    },
+    {
+      "id": "s046",
+      "title": "Beautiful",
+      "artist": "Crush",
+      "genre": "R&B"
+    },
+    {
+      "id": "s047",
+      "title": "좋아서 그래",
+      "artist": "쏠",
+      "genre": "R&B"
+    },
+    {
+      "id": "s048",
+      "title": "헤어지자 말해요",
+      "artist": "박재정",
+      "genre": "R&B"
+    },
+    {
+      "id": "s049",
+      "title": "모든 날 모든 순간",
+      "artist": "폴킴",
+      "genre": "R&B"
+    },
+    {
+      "id": "s050",
+      "title": "선물",
+      "artist": "MeloMance",
+      "genre": "R&B"
+    },
+    {
+      "id": "s051",
+      "title": "Plastic Love",
+      "artist": "Mariya Takeuchi",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s052",
+      "title": "真夜中のドア",
+      "artist": "Miki Matsubara",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s053",
+      "title": "Stay With Me",
+      "artist": "Miki Matsubara",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s054",
+      "title": "4:00AM",
+      "artist": "Taeko Onuki",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s055",
+      "title": "Ride on Time",
+      "artist": "Tatsuro Yamashita",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s056",
+      "title": "Sparkle",
+      "artist": "Tatsuro Yamashita",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s057",
+      "title": "夏色のナンシー",
+      "artist": "Hako Yamasaki",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s058",
+      "title": "Fly Day",
+      "artist": "Junko Ohashi",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s059",
+      "title": "Telephone Number",
+      "artist": "Junko Ohashi",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s060",
+      "title": "Midnight Pretenders",
+      "artist": "Tomoko Aran",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s061",
+      "title": "Remember Summer Days",
+      "artist": "Anri",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s062",
+      "title": "Last Summer Whisper",
+      "artist": "Anri",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s063",
+      "title": "Windy Summer",
+      "artist": "Anri",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s064",
+      "title": "I Want You",
+      "artist": "Taeko Onuki",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s065",
+      "title": "Fly Me To The Moon",
+      "artist": "Frank Sinatra",
+      "genre": "재즈"
+    },
+    {
+      "id": "s066",
+      "title": "My Funny Valentine",
+      "artist": "Chet Baker",
+      "genre": "재즈"
+    },
+    {
+      "id": "s067",
+      "title": "Take Five",
+      "artist": "Dave Brubeck",
+      "genre": "재즈"
+    },
+    {
+      "id": "s068",
+      "title": "So What",
+      "artist": "Miles Davis",
+      "genre": "재즈"
+    },
+    {
+      "id": "s069",
+      "title": "Autumn Leaves",
+      "artist": "Bill Evans",
+      "genre": "재즈"
+    },
+    {
+      "id": "s070",
+      "title": "Blue in Green",
+      "artist": "Miles Davis",
+      "genre": "재즈"
+    },
+    {
+      "id": "s071",
+      "title": "Round Midnight",
+      "artist": "Thelonious Monk",
+      "genre": "재즈"
+    },
+    {
+      "id": "s072",
+      "title": "Misty",
+      "artist": "Erroll Garner",
+      "genre": "재즈"
+    },
+    {
+      "id": "s073",
+      "title": "Cantaloupe Island",
+      "artist": "Herbie Hancock",
+      "genre": "재즈"
+    },
+    {
+      "id": "s074",
+      "title": "Feeling Good",
+      "artist": "Nina Simone",
+      "genre": "재즈"
+    },
+    {
+      "id": "s075",
+      "title": "What a Wonderful World",
+      "artist": "Louis Armstrong",
+      "genre": "재즈"
+    },
+    {
+      "id": "s076",
+      "title": "Georgia on My Mind",
+      "artist": "Ray Charles",
+      "genre": "재즈"
+    },
+    {
+      "id": "s077",
+      "title": "La Vie En Rose",
+      "artist": "Louis Armstrong",
+      "genre": "재즈"
+    },
+    {
+      "id": "s078",
+      "title": "Spain",
+      "artist": "Chick Corea",
+      "genre": "재즈"
+    },
+    {
+      "id": "s079",
+      "title": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "genre": "록"
+    },
+    {
+      "id": "s080",
+      "title": "Creep",
+      "artist": "Radiohead",
+      "genre": "록"
+    },
+    {
+      "id": "s081",
+      "title": "Yellow",
+      "artist": "Coldplay",
+      "genre": "록"
+    },
+    {
+      "id": "s082",
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "genre": "록"
+    },
+    {
+      "id": "s083",
+      "title": "Don't Look Back in Anger",
+      "artist": "Oasis",
+      "genre": "록"
+    },
+    {
+      "id": "s084",
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "genre": "록"
+    },
+    {
+      "id": "s085",
+      "title": "Seven Nation Army",
+      "artist": "The White Stripes",
+      "genre": "록"
+    },
+    {
+      "id": "s086",
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "genre": "록"
+    },
+    {
+      "id": "s087",
+      "title": "고요속의 외침",
+      "artist": "서태지",
+      "genre": "록"
+    },
+    {
+      "id": "s088",
+      "title": "Hello",
+      "artist": "신해철",
+      "genre": "록"
+    },
+    {
+      "id": "s089",
+      "title": "그대에게",
+      "artist": "무한궤도",
+      "genre": "록"
+    },
+    {
+      "id": "s090",
+      "title": "벚꽃엔딩",
+      "artist": "버스커버스커",
+      "genre": "록"
+    },
+    {
+      "id": "s091",
+      "title": "여수 밤바다",
+      "artist": "버스커버스커",
+      "genre": "록"
+    },
+    {
+      "id": "s092",
+      "title": "걱정말아요 그대",
+      "artist": "들국화",
+      "genre": "록"
+    },
+    {
+      "id": "s093",
+      "title": "좋아",
+      "artist": "윤도현",
+      "genre": "록"
+    },
+    {
+      "id": "s094",
+      "title": "해야",
+      "artist": "크라잉넛",
+      "genre": "록"
+    },
+    {
+      "id": "s095",
+      "title": "Strobe",
+      "artist": "deadmau5",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s096",
+      "title": "Midnight City",
+      "artist": "M83",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s097",
+      "title": "Opus",
+      "artist": "Eric Prydz",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s098",
+      "title": "Faded",
+      "artist": "Alan Walker",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s099",
+      "title": "Animals",
+      "artist": "Martin Garrix",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s100",
+      "title": "Clarity",
+      "artist": "Zedd",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s101",
+      "title": "Sun Models",
+      "artist": "ODESZA",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s102",
+      "title": "Say My Name",
+      "artist": "ODESZA",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s103",
+      "title": "Tadow",
+      "artist": "Masego",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s104",
+      "title": "Genesis",
+      "artist": "Grimes",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s105",
+      "title": "Latch",
+      "artist": "Disclosure",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s106",
+      "title": "You & Me",
+      "artist": "Disclosure",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s107",
+      "title": "Innerbloom",
+      "artist": "RÜFÜS DU SOL",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s108",
+      "title": "No Sleep",
+      "artist": "Martin Garrix",
+      "genre": "일렉트로닉"
+    },
+    {
+      "id": "s109",
+      "title": "이별택시",
+      "artist": "김연우",
+      "genre": "발라드"
+    },
+    {
+      "id": "s110",
+      "title": "사랑보다 깊은 상처",
+      "artist": "임재범",
+      "genre": "발라드"
+    },
+    {
+      "id": "s111",
+      "title": "너를 위해",
+      "artist": "임재범",
+      "genre": "발라드"
+    },
+    {
+      "id": "s112",
+      "title": "소나기",
+      "artist": "윤하",
+      "genre": "발라드"
+    },
+    {
+      "id": "s113",
+      "title": "비밀번호 486",
+      "artist": "윤하",
+      "genre": "발라드"
+    },
+    {
+      "id": "s114",
+      "title": "안녕",
+      "artist": "폴킴",
+      "genre": "발라드"
+    },
+    {
+      "id": "s115",
+      "title": "모든 날, 모든 순간",
+      "artist": "폴킴",
+      "genre": "발라드"
+    },
+    {
+      "id": "s116",
+      "title": "보고싶다",
+      "artist": "김범수",
+      "genre": "발라드"
+    },
+    {
+      "id": "s117",
+      "title": "하루",
+      "artist": "김범수",
+      "genre": "발라드"
+    },
+    {
+      "id": "s118",
+      "title": "끝사랑",
+      "artist": "김범수",
+      "genre": "발라드"
+    },
+    {
+      "id": "s119",
+      "title": "When I Was Your Man",
+      "artist": "Bruno Mars",
+      "genre": "발라드"
+    },
+    {
+      "id": "s120",
+      "title": "그게 나야",
+      "artist": "김동률",
+      "genre": "발라드"
+    },
+    {
+      "id": "s121",
+      "title": "기억의 습작",
+      "artist": "김동률",
+      "genre": "발라드"
+    },
+    {
+      "id": "s122",
+      "title": "감사",
+      "artist": "김동률",
+      "genre": "발라드"
+    },
+    {
+      "id": "s123",
+      "title": "취중진담",
+      "artist": "김동률",
+      "genre": "발라드"
+    },
+    {
+      "id": "s124",
+      "title": "내사람",
+      "artist": "SG워너비",
+      "genre": "발라드"
+    },
+    {
+      "id": "s125",
+      "title": "Ditto",
+      "artist": "NewJeans",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s126",
+      "title": "Hype Boy",
+      "artist": "NewJeans",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s127",
+      "title": "Super Shy",
+      "artist": "NewJeans",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s128",
+      "title": "OMG",
+      "artist": "NewJeans",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s129",
+      "title": "Attention",
+      "artist": "NewJeans",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s130",
+      "title": "후라이의 꿈",
+      "artist": "AKMU",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s131",
+      "title": "ETA",
+      "artist": "NewJeans",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s132",
+      "title": "Love Lee",
+      "artist": "AKMU",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s133",
+      "title": "Antifragile",
+      "artist": "LE SSERAFIM",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s134",
+      "title": "FEARLESS",
+      "artist": "LE SSERAFIM",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s135",
+      "title": "Unforgiven",
+      "artist": "LE SSERAFIM",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s136",
+      "title": "Cupid",
+      "artist": "FIFTY FIFTY",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s137",
+      "title": "Spicy",
+      "artist": "aespa",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s138",
+      "title": "Next Level",
+      "artist": "aespa",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s139",
+      "title": "Savage",
+      "artist": "aespa",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s140",
+      "title": "Drama",
+      "artist": "aespa",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s141",
+      "title": "Snowman",
+      "artist": "WYS",
+      "genre": "로파이"
+    },
+    {
+      "id": "s142",
+      "title": "Affection",
+      "artist": "Jinsang",
+      "genre": "로파이"
+    },
+    {
+      "id": "s143",
+      "title": "Summertime",
+      "artist": "Jinsang",
+      "genre": "로파이"
+    },
+    {
+      "id": "s144",
+      "title": "Coffee",
+      "artist": "Beabadoobee",
+      "genre": "로파이"
+    },
+    {
+      "id": "s145",
+      "title": "Sleepless",
+      "artist": "L.Dre",
+      "genre": "로파이"
+    },
+    {
+      "id": "s146",
+      "title": "Aruarian Dance",
+      "artist": "Nujabes",
+      "genre": "로파이"
+    },
+    {
+      "id": "s147",
+      "title": "Feather",
+      "artist": "Nujabes",
+      "genre": "로파이"
+    },
+    {
+      "id": "s148",
+      "title": "Luv(sic)",
+      "artist": "Nujabes",
+      "genre": "로파이"
+    },
+    {
+      "id": "s149",
+      "title": "Reflection Eternal",
+      "artist": "Nujabes",
+      "genre": "로파이"
+    },
+    {
+      "id": "s150",
+      "title": "Lazy Sunday",
+      "artist": "Idealism",
+      "genre": "로파이"
+    },
+    {
+      "id": "s151",
+      "title": "Comfort Chain",
+      "artist": "Philanthrope",
+      "genre": "로파이"
+    },
+    {
+      "id": "s152",
+      "title": "Coffee Break",
+      "artist": "Towerz",
+      "genre": "로파이"
+    },
+    {
+      "id": "s153",
+      "title": "Sunset Lover",
+      "artist": "Petit Biscuit",
+      "genre": "로파이"
+    },
+    {
+      "id": "s154",
+      "title": "Mirage",
+      "artist": "Tomppabeats",
+      "genre": "로파이"
+    },
+    {
+      "id": "s155",
+      "title": "Weightless",
+      "artist": "Marconi Union",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s156",
+      "title": "An Ending (Ascent)",
+      "artist": "Brian Eno",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s157",
+      "title": "1/1",
+      "artist": "Brian Eno",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s158",
+      "title": "Avril 14th",
+      "artist": "Aphex Twin",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s159",
+      "title": "Music for Airports",
+      "artist": "Brian Eno",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s160",
+      "title": "Saman",
+      "artist": "Ólafur Arnalds",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s161",
+      "title": "Near Light",
+      "artist": "Ólafur Arnalds",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s162",
+      "title": "Re:stacks",
+      "artist": "Bon Iver",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s163",
+      "title": "Holocene",
+      "artist": "Bon Iver",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s164",
+      "title": "Spiegel im Spiegel",
+      "artist": "Arvo Pärt",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s165",
+      "title": "On the Nature of Daylight",
+      "artist": "Max Richter",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s166",
+      "title": "Experience",
+      "artist": "Ludovico Einaudi",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s167",
+      "title": "Nuvole Bianche",
+      "artist": "Ludovico Einaudi",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s168",
+      "title": "Una Mattina",
+      "artist": "Ludovico Einaudi",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s169",
+      "title": "Eve, Psyche & The Bluebeard’s wife",
+      "artist": "LE SSERAFIM",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s170",
+      "title": "Perfect Night",
+      "artist": "LE SSERAFIM",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s171",
+      "title": "Get Up",
+      "artist": "NewJeans",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s172",
+      "title": "Cool With You",
+      "artist": "NewJeans",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s173",
+      "title": "New Jeans",
+      "artist": "NewJeans",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s174",
+      "title": "ASAP",
+      "artist": "STAYC",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s175",
+      "title": "Teddy Bear",
+      "artist": "STAYC",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s176",
+      "title": "Bubble",
+      "artist": "STAYC",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s177",
+      "title": "Queencard",
+      "artist": "(여자)아이들",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s178",
+      "title": "Tomboy",
+      "artist": "(여자)아이들",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s179",
+      "title": "Nxde",
+      "artist": "(여자)아이들",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s180",
+      "title": "I AM",
+      "artist": "IVE",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s181",
+      "title": "LOVE DIVE",
+      "artist": "IVE",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s182",
+      "title": "After LIKE",
+      "artist": "IVE",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s183",
+      "title": "Either Way",
+      "artist": "IVE",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s184",
+      "title": "Baddie",
+      "artist": "IVE",
+      "genre": "뉴진스류"
+    },
+    {
+      "id": "s185",
+      "title": "On the Nature of Daylight (Live)",
+      "artist": "Max Richter",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s186",
+      "title": "La Vie En Rose (Acoustic)",
+      "artist": "Louis Armstrong",
+      "genre": "재즈"
+    },
+    {
+      "id": "s187",
+      "title": "My Funny Valentine (Remix)",
+      "artist": "Chet Baker",
+      "genre": "재즈"
+    },
+    {
+      "id": "s188",
+      "title": "Coffee Break (Inst.)",
+      "artist": "Towerz",
+      "genre": "로파이"
+    },
+    {
+      "id": "s189",
+      "title": "1/1 (Live)",
+      "artist": "Brian Eno",
+      "genre": "앰비언트"
+    },
+    {
+      "id": "s190",
+      "title": "언젠가는 (Acoustic)",
+      "artist": "잔나비",
+      "genre": "인디"
+    },
+    {
+      "id": "s191",
+      "title": "Love Lee (Remix)",
+      "artist": "AKMU",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s192",
+      "title": "真夜中のドア (Inst.)",
+      "artist": "Miki Matsubara",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s193",
+      "title": "FEARLESS (Live)",
+      "artist": "LE SSERAFIM",
+      "genre": "K-팝"
+    },
+    {
+      "id": "s194",
+      "title": "Remember Summer Days (Acoustic)",
+      "artist": "Anri",
+      "genre": "시티팝"
+    },
+    {
+      "id": "s195",
+      "title": "Antifreeze (Remix)",
+      "artist": "검정치마",
+      "genre": "인디"
+    },
+    {
+      "id": "s196",
+      "title": "No make up (Inst.)",
+      "artist": "자이언티",
+      "genre": "R&B"
+    },
+    {
+      "id": "s197",
+      "title": "Mirage (Live)",
+      "artist": "Tomppabeats",
+      "genre": "로파이"
+    },
+    {
+      "id": "s198",
+      "title": "정이라고 하자 (Acoustic)",
+      "artist": "BIG Naughty",
+      "genre": "힙합"
+    },
+    {
+      "id": "s199",
+      "title": "붙어!Buッタ! (Remix)",
+      "artist": "pH-1",
+      "genre": "힙합"
+    },
+    {
+      "id": "s200",
+      "title": "Midnight City (Inst.)",
+      "artist": "M83",
+      "genre": "일렉트로닉"
+    }
+  ],
+  "users": [
+    {
+      "id": "u01",
+      "nickname": "새벽세시",
+      "genreWeights": {
+        "일렉트로닉": 0.29,
+        "인디": 0.46,
+        "뉴진스류": 0.25
+      },
+      "likes": [
+        {
+          "songId": "s005",
+          "comment": ""
+        },
+        {
+          "songId": "s013",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s200",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s008",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s108",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s012",
+          "comment": ""
+        },
+        {
+          "songId": "s007",
+          "comment": ""
+        },
+        {
+          "songId": "s178",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s101",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s006",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s106",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s105",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s099",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s171",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s096",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s195",
+          "comment": ""
+        },
+        {
+          "songId": "s001",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s004",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s011",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s186",
+          "comment": ""
+        },
+        {
+          "songId": "s173",
+          "comment": ""
+        },
+        {
+          "songId": "s081",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s095",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s014",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s177",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s062",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s015",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s169",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s176",
+          "comment": ""
+        },
+        {
+          "songId": "s168",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s179",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s104",
+          "comment": ""
+        },
+        {
+          "songId": "s103",
+          "comment": ""
+        },
+        {
+          "songId": "s184",
+          "comment": ""
+        },
+        {
+          "songId": "s182",
+          "comment": ""
+        },
+        {
+          "songId": "s059",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s028",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s174",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s170",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s010",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s126",
+          "comment": "여운 오래감"
+        }
+      ],
+      "bio": "새벽에만 음악이 들려요"
+    },
+    {
+      "id": "u02",
+      "nickname": "디깅중독",
+      "genreWeights": {
+        "힙합": 0.5,
+        "인디": 0.5
+      },
+      "likes": [
+        {
+          "songId": "s002",
+          "comment": ""
+        },
+        {
+          "songId": "s073",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s008",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s138",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s097",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s152",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s014",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s010",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s017",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s020",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s016",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s190",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s198",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s009",
+          "comment": ""
+        },
+        {
+          "songId": "s007",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s034",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s004",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s012",
+          "comment": ""
+        },
+        {
+          "songId": "s006",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s003",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s181",
+          "comment": ""
+        },
+        {
+          "songId": "s028",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s011",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s121",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s026",
+          "comment": ""
+        },
+        {
+          "songId": "s033",
+          "comment": "첫 소절에 소름"
+        }
+      ],
+      "bio": "하루 3시간은 들어야 사는 사람"
+    },
+    {
+      "id": "u03",
+      "nickname": "음표줍는사람",
+      "genreWeights": {
+        "발라드": 0.57,
+        "일렉트로닉": 0.43
+      },
+      "likes": [
+        {
+          "songId": "s101",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s121",
+          "comment": ""
+        },
+        {
+          "songId": "s117",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s105",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s104",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s107",
+          "comment": ""
+        },
+        {
+          "songId": "s098",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s109",
+          "comment": ""
+        },
+        {
+          "songId": "s085",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s114",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s168",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s113",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s120",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s096",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s111",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s100",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s042",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s118",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s173",
+          "comment": ""
+        },
+        {
+          "songId": "s112",
+          "comment": ""
+        },
+        {
+          "songId": "s110",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s124",
+          "comment": ""
+        },
+        {
+          "songId": "s115",
+          "comment": ""
+        },
+        {
+          "songId": "s011",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s123",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s033",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s099",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s095",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s108",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s102",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s116",
+          "comment": ""
+        },
+        {
+          "songId": "s094",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s200",
+          "comment": ""
+        },
+        {
+          "songId": "s119",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s064",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s020",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s026",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s036",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s097",
+          "comment": ""
+        },
+        {
+          "songId": "s084",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s004",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s167",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s136",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s005",
+          "comment": ""
+        }
+      ],
+      "bio": "용도별 플리 5개 운영중"
+    },
+    {
+      "id": "u04",
+      "nickname": "플리장인",
+      "genreWeights": {
+        "일렉트로닉": 0.38,
+        "재즈": 0.26,
+        "발라드": 0.36
+      },
+      "likes": [
+        {
+          "songId": "s105",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s121",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s129",
+          "comment": ""
+        },
+        {
+          "songId": "s111",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s070",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s116",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s107",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s128",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s097",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s155",
+          "comment": ""
+        },
+        {
+          "songId": "s077",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s101",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s123",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s119",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s010",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s186",
+          "comment": ""
+        },
+        {
+          "songId": "s075",
+          "comment": ""
+        },
+        {
+          "songId": "s096",
+          "comment": ""
+        },
+        {
+          "songId": "s122",
+          "comment": ""
+        },
+        {
+          "songId": "s099",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s147",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s103",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s197",
+          "comment": ""
+        },
+        {
+          "songId": "s078",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s072",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s043",
+          "comment": ""
+        },
+        {
+          "songId": "s158",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s173",
+          "comment": ""
+        },
+        {
+          "songId": "s114",
+          "comment": ""
+        },
+        {
+          "songId": "s175",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s102",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s074",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s112",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s065",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s200",
+          "comment": ""
+        },
+        {
+          "songId": "s071",
+          "comment": ""
+        },
+        {
+          "songId": "s067",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s108",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s109",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s124",
+          "comment": ""
+        },
+        {
+          "songId": "s113",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s061",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s118",
+          "comment": ""
+        },
+        {
+          "songId": "s073",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s171",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s187",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s100",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s044",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s082",
+          "comment": ""
+        },
+        {
+          "songId": "s069",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s141",
+          "comment": ""
+        },
+        {
+          "songId": "s143",
+          "comment": ""
+        }
+      ],
+      "bio": "가사보다 분위기파"
+    },
+    {
+      "id": "u05",
+      "nickname": "로파이러버",
+      "genreWeights": {
+        "힙합": 1
+      },
+      "likes": [
+        {
+          "songId": "s018",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s031",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s029",
+          "comment": ""
+        },
+        {
+          "songId": "s005",
+          "comment": ""
+        },
+        {
+          "songId": "s038",
+          "comment": ""
+        },
+        {
+          "songId": "s026",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s197",
+          "comment": ""
+        },
+        {
+          "songId": "s025",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s198",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s032",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s122",
+          "comment": ""
+        },
+        {
+          "songId": "s021",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s199",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s010",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s020",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s067",
+          "comment": ""
+        },
+        {
+          "songId": "s063",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s024",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s030",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s019",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s022",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s033",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s034",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s027",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s177",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s028",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s108",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s130",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s180",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s023",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s086",
+          "comment": ""
+        },
+        {
+          "songId": "s017",
+          "comment": ""
+        },
+        {
+          "songId": "s171",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s118",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s164",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s103",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s111",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s097",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s046",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s091",
+          "comment": ""
+        },
+        {
+          "songId": "s178",
+          "comment": ""
+        },
+        {
+          "songId": "s014",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s174",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s073",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s107",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s176",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s146",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s047",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s088",
+          "comment": "코드 진행 예술"
+        }
+      ],
+      "bio": "베이스라인부터 듣습니다"
+    },
+    {
+      "id": "u06",
+      "nickname": "베이스헤드",
+      "genreWeights": {
+        "재즈": 1
+      },
+      "likes": [
+        {
+          "songId": "s054",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s069",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s078",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s116",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s074",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s073",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s187",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s070",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s076",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s075",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s072",
+          "comment": ""
+        },
+        {
+          "songId": "s181",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s068",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s077",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s065",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s163",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s135",
+          "comment": ""
+        },
+        {
+          "songId": "s157",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s088",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s071",
+          "comment": ""
+        },
+        {
+          "songId": "s009",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s118",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s127",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s089",
+          "comment": ""
+        },
+        {
+          "songId": "s053",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s168",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s196",
+          "comment": "새벽 산책용"
+        }
+      ],
+      "bio": "재즈로 하루를 닫아요"
+    },
+    {
+      "id": "u07",
+      "nickname": "재즈고양이",
+      "genreWeights": {
+        "인디": 1
+      },
+      "likes": [
+        {
+          "songId": "s154",
+          "comment": ""
+        },
+        {
+          "songId": "s088",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s004",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s003",
+          "comment": ""
+        },
+        {
+          "songId": "s131",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s005",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s195",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s159",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s009",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s012",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s002",
+          "comment": ""
+        },
+        {
+          "songId": "s007",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s066",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s015",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s001",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s190",
+          "comment": ""
+        },
+        {
+          "songId": "s010",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s011",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s008",
+          "comment": ""
+        },
+        {
+          "songId": "s016",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s006",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s097",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s112",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s072",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s126",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s049",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s028",
+          "comment": ""
+        },
+        {
+          "songId": "s014",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s043",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s077",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s013",
+          "comment": "드롭 미쳤음"
+        }
+      ],
+      "bio": "시티팝이면 일단 저장"
+    },
+    {
+      "id": "u08",
+      "nickname": "시티팝키드",
+      "genreWeights": {
+        "로파이": 0.57,
+        "시티팝": 0.43
+      },
+      "likes": [
+        {
+          "songId": "s153",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s149",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s057",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s197",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s150",
+          "comment": ""
+        },
+        {
+          "songId": "s152",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s188",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s165",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s052",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s143",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s132",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s148",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s194",
+          "comment": ""
+        },
+        {
+          "songId": "s056",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s053",
+          "comment": ""
+        },
+        {
+          "songId": "s154",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s130",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s144",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s141",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s060",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s064",
+          "comment": ""
+        },
+        {
+          "songId": "s099",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s059",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s156",
+          "comment": ""
+        },
+        {
+          "songId": "s058",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s151",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s089",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s157",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s108",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s147",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s051",
+          "comment": "이거 듣고 디깅 시작"
+        }
+      ],
+      "bio": "인디씬 파고드는 중"
+    },
+    {
+      "id": "u09",
+      "nickname": "인디감성",
+      "genreWeights": {
+        "로파이": 0.52,
+        "록": 0.48
+      },
+      "likes": [
+        {
+          "songId": "s121",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s147",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s089",
+          "comment": ""
+        },
+        {
+          "songId": "s088",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s143",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s141",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s091",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s044",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s153",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s029",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s146",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s104",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s092",
+          "comment": ""
+        },
+        {
+          "songId": "s090",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s145",
+          "comment": ""
+        },
+        {
+          "songId": "s149",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s085",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s148",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s084",
+          "comment": ""
+        },
+        {
+          "songId": "s176",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s188",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s142",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s151",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s027",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s097",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s083",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s177",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s124",
+          "comment": ""
+        },
+        {
+          "songId": "s150",
+          "comment": ""
+        },
+        {
+          "songId": "s066",
+          "comment": ""
+        },
+        {
+          "songId": "s197",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s082",
+          "comment": ""
+        },
+        {
+          "songId": "s046",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s079",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s107",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s074",
+          "comment": ""
+        },
+        {
+          "songId": "s087",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s170",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s068",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s056",
+          "comment": ""
+        },
+        {
+          "songId": "s094",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s144",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s093",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s100",
+          "comment": ""
+        },
+        {
+          "songId": "s014",
+          "comment": ""
+        },
+        {
+          "songId": "s080",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s013",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s152",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s161",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s040",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s054",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s035",
+          "comment": "계속 무한반복중"
+        }
+      ],
+      "bio": "비트 찾으러 다녀요"
+    },
+    {
+      "id": "u10",
+      "nickname": "비트메이커",
+      "genreWeights": {
+        "앰비언트": 1
+      },
+      "likes": [
+        {
+          "songId": "s156",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s157",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s161",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s158",
+          "comment": ""
+        },
+        {
+          "songId": "s168",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s123",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s061",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s185",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s164",
+          "comment": ""
+        },
+        {
+          "songId": "s163",
+          "comment": ""
+        },
+        {
+          "songId": "s167",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s155",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s160",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s162",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s087",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s077",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s093",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s189",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s048",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s179",
+          "comment": ""
+        },
+        {
+          "songId": "s166",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s165",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s070",
+          "comment": ""
+        },
+        {
+          "songId": "s114",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s183",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s135",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s098",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s029",
+          "comment": ""
+        },
+        {
+          "songId": "s138",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s159",
+          "comment": ""
+        },
+        {
+          "songId": "s106",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s101",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s052",
+          "comment": ""
+        },
+        {
+          "songId": "s152",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s110",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s099",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s031",
+          "comment": "취향저격"
+        }
+      ],
+      "bio": "잔잔한 거 모으는 방"
+    },
+    {
+      "id": "u11",
+      "nickname": "앰비언트룸",
+      "genreWeights": {
+        "일렉트로닉": 0.45,
+        "록": 0.55
+      },
+      "likes": [
+        {
+          "songId": "s087",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s105",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s107",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s081",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s182",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s102",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s098",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s106",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s108",
+          "comment": ""
+        },
+        {
+          "songId": "s086",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s088",
+          "comment": ""
+        },
+        {
+          "songId": "s200",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s002",
+          "comment": ""
+        },
+        {
+          "songId": "s083",
+          "comment": ""
+        },
+        {
+          "songId": "s091",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s104",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s099",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s095",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s193",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s101",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s114",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s097",
+          "comment": ""
+        },
+        {
+          "songId": "s103",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s089",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s090",
+          "comment": ""
+        },
+        {
+          "songId": "s068",
+          "comment": ""
+        },
+        {
+          "songId": "s084",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s044",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s093",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s082",
+          "comment": ""
+        },
+        {
+          "songId": "s045",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s061",
+          "comment": ""
+        },
+        {
+          "songId": "s007",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s085",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s080",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s139",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s152",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s079",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s100",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s126",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s096",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s164",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s094",
+          "comment": ""
+        },
+        {
+          "songId": "s034",
+          "comment": ""
+        },
+        {
+          "songId": "s036",
+          "comment": ""
+        },
+        {
+          "songId": "s029",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s063",
+          "comment": "여운 오래감"
+        }
+      ],
+      "bio": "취향 비슷한 사람 환영"
+    },
+    {
+      "id": "u12",
+      "nickname": "취향수집가",
+      "genreWeights": {
+        "K-팝": 1
+      },
+      "likes": [
+        {
+          "songId": "s137",
+          "comment": ""
+        },
+        {
+          "songId": "s127",
+          "comment": ""
+        },
+        {
+          "songId": "s049",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s164",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s193",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s131",
+          "comment": ""
+        },
+        {
+          "songId": "s132",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s136",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s139",
+          "comment": ""
+        },
+        {
+          "songId": "s067",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s126",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s138",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s140",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s128",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s187",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s117",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s129",
+          "comment": ""
+        },
+        {
+          "songId": "s130",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s191",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s133",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s165",
+          "comment": ""
+        },
+        {
+          "songId": "s166",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s134",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s197",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s053",
+          "comment": ""
+        },
+        {
+          "songId": "s070",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s182",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s125",
+          "comment": ""
+        },
+        {
+          "songId": "s101",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s135",
+          "comment": ""
+        },
+        {
+          "songId": "s063",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s041",
+          "comment": ""
+        }
+      ],
+      "bio": "밤 산책 BGM 큐레이터"
+    },
+    {
+      "id": "u13",
+      "nickname": "밤산책",
+      "genreWeights": {
+        "R&B": 0.2,
+        "뉴진스류": 0.45,
+        "K-팝": 0.36
+      },
+      "likes": [
+        {
+          "songId": "s178",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s177",
+          "comment": ""
+        },
+        {
+          "songId": "s040",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s175",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s138",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s128",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s183",
+          "comment": ""
+        },
+        {
+          "songId": "s174",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s133",
+          "comment": ""
+        },
+        {
+          "songId": "s004",
+          "comment": ""
+        },
+        {
+          "songId": "s170",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s103",
+          "comment": ""
+        },
+        {
+          "songId": "s136",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s098",
+          "comment": ""
+        },
+        {
+          "songId": "s140",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s180",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s003",
+          "comment": ""
+        },
+        {
+          "songId": "s161",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s176",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s191",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s182",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s172",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s139",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s125",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s171",
+          "comment": ""
+        },
+        {
+          "songId": "s173",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s131",
+          "comment": ""
+        },
+        {
+          "songId": "s068",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s129",
+          "comment": ""
+        },
+        {
+          "songId": "s091",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s041",
+          "comment": ""
+        },
+        {
+          "songId": "s019",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s074",
+          "comment": ""
+        },
+        {
+          "songId": "s132",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s135",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s126",
+          "comment": "분위기 압도적"
+        }
+      ],
+      "bio": "헤드폰 없이 못 삽니다"
+    },
+    {
+      "id": "u14",
+      "nickname": "헤드폰귀신",
+      "genreWeights": {
+        "뉴진스류": 0.71,
+        "재즈": 0.29
+      },
+      "likes": [
+        {
+          "songId": "s172",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s182",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s086",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s076",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s002",
+          "comment": "가사 박힘"
+        },
+        {
+          "songId": "s039",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s177",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s174",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s179",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s184",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s074",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s071",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s072",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s183",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s070",
+          "comment": ""
+        },
+        {
+          "songId": "s050",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s170",
+          "comment": ""
+        },
+        {
+          "songId": "s033",
+          "comment": ""
+        },
+        {
+          "songId": "s186",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s187",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s078",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s180",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s112",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s175",
+          "comment": "코드 진행 예술"
+        },
+        {
+          "songId": "s155",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s171",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s065",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s178",
+          "comment": ""
+        },
+        {
+          "songId": "s073",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s066",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s169",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s181",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s173",
+          "comment": "계절 타는 곡"
+        },
+        {
+          "songId": "s060",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s132",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s176",
+          "comment": "아침에 들으면 좋음"
+        },
+        {
+          "songId": "s198",
+          "comment": ""
+        },
+        {
+          "songId": "s139",
+          "comment": ""
+        },
+        {
+          "songId": "s077",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s068",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s109",
+          "comment": "귀에 감김"
+        }
+      ],
+      "bio": "멜로디 한 줄에 꽂힘"
+    },
+    {
+      "id": "u15",
+      "nickname": "멜로디캐처",
+      "genreWeights": {
+        "일렉트로닉": 0.24,
+        "발라드": 0.42,
+        "로파이": 0.33
+      },
+      "likes": [
+        {
+          "songId": "s111",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s109",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s113",
+          "comment": ""
+        },
+        {
+          "songId": "s122",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s142",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s150",
+          "comment": ""
+        },
+        {
+          "songId": "s100",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s048",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s124",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s114",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s107",
+          "comment": "새벽 감성 그 자체"
+        },
+        {
+          "songId": "s099",
+          "comment": "새벽 작업용"
+        },
+        {
+          "songId": "s153",
+          "comment": "드롭 미쳤음"
+        },
+        {
+          "songId": "s149",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s172",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s145",
+          "comment": ""
+        },
+        {
+          "songId": "s119",
+          "comment": ""
+        },
+        {
+          "songId": "s104",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s116",
+          "comment": "여운 오래감"
+        },
+        {
+          "songId": "s118",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s151",
+          "comment": ""
+        },
+        {
+          "songId": "s132",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s146",
+          "comment": "이거 듣고 디깅 시작"
+        },
+        {
+          "songId": "s049",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s115",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s154",
+          "comment": "집중 잘됨"
+        },
+        {
+          "songId": "s123",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s098",
+          "comment": ""
+        },
+        {
+          "songId": "s097",
+          "comment": ""
+        },
+        {
+          "songId": "s073",
+          "comment": "첫 소절에 소름"
+        },
+        {
+          "songId": "s170",
+          "comment": "비 오는 퇴근길"
+        },
+        {
+          "songId": "s197",
+          "comment": ""
+        },
+        {
+          "songId": "s173",
+          "comment": ""
+        },
+        {
+          "songId": "s152",
+          "comment": "귀에 감김"
+        },
+        {
+          "songId": "s068",
+          "comment": ""
+        },
+        {
+          "songId": "s121",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s188",
+          "comment": "잠들기 전 루틴"
+        },
+        {
+          "songId": "s106",
+          "comment": "베이스 라인 미침"
+        },
+        {
+          "songId": "s110",
+          "comment": "운동 텐션 올리는 용"
+        },
+        {
+          "songId": "s072",
+          "comment": "운전할 때 최고"
+        },
+        {
+          "songId": "s147",
+          "comment": "보컬 톤 미쳤다"
+        },
+        {
+          "songId": "s120",
+          "comment": "울고 싶을 때"
+        },
+        {
+          "songId": "s067",
+          "comment": "취향저격"
+        },
+        {
+          "songId": "s117",
+          "comment": "드라이브 필수곡"
+        },
+        {
+          "songId": "s005",
+          "comment": "계속 무한반복중"
+        },
+        {
+          "songId": "s148",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s024",
+          "comment": "분위기 압도적"
+        },
+        {
+          "songId": "s032",
+          "comment": "새벽 산책용"
+        },
+        {
+          "songId": "s183",
+          "comment": "브릿지가 진짜"
+        },
+        {
+          "songId": "s184",
+          "comment": "첫 소절에 소름"
+        }
+      ],
+      "bio": "발견이 제일 즐거워요"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "p01",
+      "title": "새벽 4시의 산책",
+      "curatorId": "u09",
+      "blurb": "진짜 새벽에만 들려요",
+      "songIds": [
+        "s054",
+        "s090",
+        "s085",
+        "s074",
+        "s170",
+        "s142",
+        "s147",
+        "s079",
+        "s084",
+        "s121"
+      ],
+      "likeCount": 551,
+      "saveCount": 35
+    },
+    {
+      "id": "p02",
+      "title": "비 오는 날 카페에서",
+      "curatorId": "u08",
+      "blurb": "빗소리랑 잘 어울림",
+      "songIds": [
+        "s156",
+        "s141",
+        "s153",
+        "s060",
+        "s058",
+        "s151",
+        "s149",
+        "s099"
+      ],
+      "likeCount": 247,
+      "saveCount": 355
+    },
+    {
+      "id": "p03",
+      "title": "집중 안 될 때 트는 것",
+      "curatorId": "u14",
+      "blurb": "말 그대로 집중용",
+      "songIds": [
+        "s183",
+        "s109",
+        "s198",
+        "s174",
+        "s077",
+        "s175",
+        "s178",
+        "s112",
+        "s086",
+        "s066",
+        "s173",
+        "s076",
+        "s070"
+      ],
+      "likeCount": 1089,
+      "saveCount": 139
+    },
+    {
+      "id": "p04",
+      "title": "퇴근길 지하철",
+      "curatorId": "u02",
+      "blurb": "퇴근길에 딱",
+      "songIds": [
+        "s008",
+        "s017",
+        "s138",
+        "s003",
+        "s016",
+        "s034",
+        "s010",
+        "s007"
+      ],
+      "likeCount": 105,
+      "saveCount": 138
+    },
+    {
+      "id": "p05",
+      "title": "드라이브 윈도우 다운",
+      "curatorId": "u08",
+      "blurb": "창문 내리고 들으세요",
+      "songIds": [
+        "s052",
+        "s154",
+        "s130",
+        "s059",
+        "s149",
+        "s150",
+        "s144",
+        "s153"
+      ],
+      "likeCount": 794,
+      "saveCount": 189
+    },
+    {
+      "id": "p06",
+      "title": "잠 안 오는 밤",
+      "curatorId": "u06",
+      "blurb": "잠들기 전 루틴",
+      "songIds": [
+        "s089",
+        "s075",
+        "s074",
+        "s068",
+        "s065",
+        "s072",
+        "s116",
+        "s168"
+      ],
+      "likeCount": 823,
+      "saveCount": 373
+    },
+    {
+      "id": "p07",
+      "title": "운동 텐션 끌어올리기",
+      "curatorId": "u05",
+      "blurb": "심박수 올라감 주의",
+      "songIds": [
+        "s023",
+        "s024",
+        "s130",
+        "s103",
+        "s028",
+        "s017",
+        "s038",
+        "s118"
+      ],
+      "likeCount": 1104,
+      "saveCount": 411
+    },
+    {
+      "id": "p08",
+      "title": "일요일 아침 햇살",
+      "curatorId": "u14",
+      "blurb": "햇살 맞으며",
+      "songIds": [
+        "s074",
+        "s183",
+        "s187",
+        "s077",
+        "s180",
+        "s176",
+        "s050",
+        "s178",
+        "s175",
+        "s182"
+      ],
+      "likeCount": 645,
+      "saveCount": 309
+    },
+    {
+      "id": "p09",
+      "title": "울고 싶은 날",
+      "curatorId": "u02",
+      "blurb": "같이 울어요",
+      "songIds": [
+        "s002",
+        "s152",
+        "s004",
+        "s012",
+        "s006",
+        "s181",
+        "s017",
+        "s034",
+        "s003",
+        "s026",
+        "s009"
+      ],
+      "likeCount": 359,
+      "saveCount": 73
+    },
+    {
+      "id": "p10",
+      "title": "작업할 때 무한반복",
+      "curatorId": "u10",
+      "blurb": "몇 시간이고 가능",
+      "songIds": [
+        "s179",
+        "s168",
+        "s166",
+        "s161",
+        "s099",
+        "s138",
+        "s165",
+        "s159",
+        "s031",
+        "s029",
+        "s185",
+        "s070",
+        "s163"
+      ],
+      "likeCount": 405,
+      "saveCount": 503
+    },
+    {
+      "id": "p11",
+      "title": "첫차 타고 집 가는 길",
+      "curatorId": "u05",
+      "blurb": "감성 폭발",
+      "songIds": [
+        "s038",
+        "s017",
+        "s028",
+        "s029",
+        "s118",
+        "s171",
+        "s198",
+        "s010",
+        "s146",
+        "s174",
+        "s164",
+        "s047"
+      ],
+      "likeCount": 280,
+      "saveCount": 16
+    },
+    {
+      "id": "p12",
+      "title": "눈 오는 날 창가",
+      "curatorId": "u01",
+      "blurb": "눈 보면서",
+      "songIds": [
+        "s195",
+        "s059",
+        "s001",
+        "s006",
+        "s173",
+        "s081",
+        "s008",
+        "s108",
+        "s174",
+        "s007",
+        "s096"
+      ],
+      "likeCount": 591,
+      "saveCount": 354
+    },
+    {
+      "id": "p13",
+      "title": "여름밤 옥상",
+      "curatorId": "u10",
+      "blurb": "여름 그 자체",
+      "songIds": [
+        "s160",
+        "s156",
+        "s158",
+        "s168",
+        "s061",
+        "s155",
+        "s110",
+        "s052",
+        "s031",
+        "s157",
+        "s093",
+        "s098",
+        "s163",
+        "s087"
+      ],
+      "likeCount": 955,
+      "saveCount": 187
+    },
+    {
+      "id": "p14",
+      "title": "혼술하는 금요일",
+      "curatorId": "u15",
+      "blurb": "혼자 마시기 좋음",
+      "songIds": [
+        "s154",
+        "s118",
+        "s120",
+        "s170",
+        "s147",
+        "s184",
+        "s113",
+        "s049",
+        "s073",
+        "s132",
+        "s111"
+      ],
+      "likeCount": 377,
+      "saveCount": 372
+    },
+    {
+      "id": "p15",
+      "title": "시티팝 입문 세트",
+      "curatorId": "u14",
+      "blurb": "여기서 시작하세요",
+      "songIds": [
+        "s109",
+        "s198",
+        "s066",
+        "s072",
+        "s076",
+        "s171",
+        "s074",
+        "s182",
+        "s155",
+        "s187",
+        "s170"
+      ],
+      "likeCount": 1045,
+      "saveCount": 480
+    },
+    {
+      "id": "p16",
+      "title": "재즈로 닫는 하루",
+      "curatorId": "u13",
+      "blurb": "하루 마무리",
+      "songIds": [
+        "s183",
+        "s191",
+        "s176",
+        "s126",
+        "s133",
+        "s125",
+        "s003",
+        "s177",
+        "s138",
+        "s175"
+      ],
+      "likeCount": 583,
+      "saveCount": 333
+    },
+    {
+      "id": "p17",
+      "title": "로파이 공부방",
+      "curatorId": "u08",
+      "blurb": "공부 잘됨 보장",
+      "songIds": [
+        "s150",
+        "s059",
+        "s051",
+        "s194",
+        "s165",
+        "s151",
+        "s053",
+        "s057",
+        "s089",
+        "s108",
+        "s147",
+        "s058",
+        "s064"
+      ],
+      "likeCount": 578,
+      "saveCount": 92
+    },
+    {
+      "id": "p18",
+      "title": "인디 디깅 스타터",
+      "curatorId": "u05",
+      "blurb": "디깅 시작점",
+      "songIds": [
+        "s103",
+        "s028",
+        "s023",
+        "s025",
+        "s111",
+        "s034",
+        "s171",
+        "s020",
+        "s178",
+        "s021",
+        "s108",
+        "s010",
+        "s180",
+        "s086"
+      ],
+      "likeCount": 1063,
+      "saveCount": 417
+    },
+    {
+      "id": "p19",
+      "title": "뉴진스류 모음",
+      "curatorId": "u14",
+      "blurb": "요즘 이 톤",
+      "songIds": [
+        "s112",
+        "s182",
+        "s002",
+        "s175",
+        "s072",
+        "s176",
+        "s155",
+        "s050",
+        "s177",
+        "s033"
+      ],
+      "likeCount": 1178,
+      "saveCount": 349
+    },
+    {
+      "id": "p20",
+      "title": "앰비언트 수면",
+      "curatorId": "u15",
+      "blurb": "재우는 용도",
+      "songIds": [
+        "s154",
+        "s188",
+        "s148",
+        "s048",
+        "s119",
+        "s097",
+        "s049",
+        "s122",
+        "s184",
+        "s147",
+        "s123",
+        "s116",
+        "s183"
+      ],
+      "likeCount": 221,
+      "saveCount": 409
+    }
+  ]
+}

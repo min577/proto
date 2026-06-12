@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F1115"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#2A2E37" stroke-width="2"/>
+  <!-- 초승달 — 새벽 감성 -->
+  <path d="M330 160a118 118 0 1 0 0 192 96 96 0 1 1 0-192z" fill="#7C9A92"/>
+  <!-- 한 줄 코멘트 점 -->
+  <circle cx="300" cy="256" r="14" fill="#E8B4B8"/>
+</svg>
